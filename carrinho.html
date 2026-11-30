@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MonkeyStore | Carrinho</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Carrinho.css">
+</head>
+
+<body>
+
+    <main class="pagina-carrinho">
+
+        <!-- TÍTULO -->
+
+        <header class="cabecalho">
+            <h1>Seu Carrinho de Compras</h1>
+            <p>Confira seus produtos, aplique cupons de desconto e escolha a forma de entrega.</p>
+        </header>
+
+        <!-- CONTEÚDO DO CARRINHO -->
+
+        <section class="conteudo-carrinho">
+
+            <div class="lista-produtos">
+
+                <!-- PRODUTO 1 -->
+
+                <article class="item-carrinho" data-preco="3699.90">
+                    <img class="imagem-item" src="Imagens/pc 2.png" alt="PC Gamer Nebula">
+
+                    <div class="detalhes-item">
+                        <span class="categoria">PC GAMER</span>
+                        <h3>PC Gamer Nebula RTX 4060</h3>
+                        <p>Ryzen 5 5600 • RTX 4060 • 16GB RAM • SSD 1TB</p>
+
+                        <div class="etiquetas">
+                            <span class="estoque-disponivel">● Em estoque</span>
+                            <span>♧ 12 meses de garantia</span>
+                        </div>
+                    </div>
+
+                    <div class="preco-item">
+                        <del>R$ 4.499,90</del>
+                        <strong>R$ 3.699,90</strong>
+                        <small>12x de R$ 308,32</small>
+                    </div>
+
+                    <div class="quantidade">
+                        <button class="menos" aria-label="Diminuir quantidade">−</button>
+                        <span class="numero">1</span>
+                        <button class="mais" aria-label="Aumentar quantidade">+</button>
+                    </div>
+
+                    <button class="remover" aria-label="Remover produto">♧</button>
+                </article>
+
+                <!-- PRODUTO 2 -->
+
+                <article class="item-carrinho" data-preco="899.90">
+                    <img class="imagem-item" src="Imagens/kit ryzen.png" alt="Processador AMD Ryzen 5 5600">
+
+                    <div class="detalhes-item">
+                        <span class="categoria">PROCESSADORES</span>
+                        <h3>Processador AMD Ryzen 5 5600</h3>
+                        <p>3.5GHz (4.4GHz Turbo) • 6-Core • 12 Threads • AM4</p>
+
+                        <div class="etiquetas">
+                            <span class="estoque-disponivel">● Em estoque</span>
+                            <span>♧ 36 meses de garantia</span>
+                        </div>
+                    </div>
+
+                    <div class="preco-item">
+                        <del>R$ 1.099,90</del>
+                        <strong>R$ 899,90</strong>
+                        <small>12x de R$ 74,99</small>
+                    </div>
+
+                    <div class="quantidade">
+                        <button class="menos" aria-label="Diminuir quantidade">−</button>
+                        <span class="numero">1</span>
+                        <button class="mais" aria-label="Aumentar quantidade">+</button>
+                    </div>
+
+                    <button class="remover" aria-label="Remover produto">♧</button>
+                </article>
+
+                <!-- PRODUTO 3 -->
+
+                <article class="item-carrinho" data-preco="499.90">
+                    <img class="imagem-item" src="Imagens/fone.png" alt="Kit Streamer Pro RGB">
+
+                    <div class="detalhes-item">
+                        <span class="categoria">PERIFÉRICOS</span>
+                        <h3>Kit Streamer Pro RGB</h3>
+                        <p>Leitura 3500MB/s • Gravação 2100MB/s</p>
+
+                        <div class="etiquetas">
+                            <span class="estoque-disponivel">● Em estoque</span>
+                            <span>♧ 36 meses de garantia</span>
+                        </div>
+                    </div>
+
+                    <div class="preco-item">
+                        <del>R$ 599,90</del>
+                        <strong>R$ 499,90</strong>
+                        <small>12x de R$ 41,66</small>
+                    </div>
+
+                    <div class="quantidade">
+                        <button class="menos" aria-label="Diminuir quantidade">−</button>
+                        <span class="numero">1</span>
+                        <button class="mais" aria-label="Aumentar quantidade">+</button>
+                    </div>
+
+                    <button class="remover" aria-label="Remover produto">♧</button>
+                </article>
+
+            </div>
+
+            <!-- RESUMO DO PEDIDO -->
+
+            <aside class="resumo">
+
+                <h2>Resumo do Pedido</h2>
+
+                <div class="linha-resumo">
+                    <span>Subtotal dos produtos (<span id="quantidade-total">3</span>)</span>
+                    <strong id="subtotal">R$ 5.099,70</strong>
+                </div>
+
+                <div class="linha-resumo desconto-linha">
+                    <span>Desconto em produtos</span>
+                    <strong id="desconto">-R$ 1.100,00</strong>
+                </div>
+
+                <div class="linha-resumo">
+                    <span>Frete</span>
+                    <span id="valor-frete">Calcular acima</span>
+                </div>
+
+                <div class="total">
+                    <span>Total a prazo</span>
+                    <strong id="total">R$ 3.999,70</strong>
+                </div>
+
+                <a href="pedidoenviado.html">
+                    <button class="finalizar" onclick="alert('Pedido encaminhado para finalização!')">
+                        Finalizar Compra
+                        <span>→</span>
+                    </button>
+                </a>
+
+            </aside>
+
+        </section>
+
+        <!-- FRETE E CUPOM -->
+
+        <section class="extras">
+
+            <div class="extra-card">
+
+                <div class="extra-titulo">
+                    <span class="icone-extra">♧</span>
+                    <h3>Calcular Frete e Prazo</h3>
+                </div>
+
+                <form id="form-frete">
+                    <input type="text" id="cep" placeholder="Informe seu CEP: Ex: 01001-000" maxlength="9">
+                    <button type="submit">OK</button>
+                </form>
+
+                <p id="mensagem-frete">Não sabe seu CEP? <a href="https://buscacepinter.correios.com.br/" target="_blank">Consulte aqui</a></p>
+
+            </div>
+
+            <div class="extra-card">
+
+                <div class="extra-titulo">
+                    <span class="icone-extra">◇</span>
+                    <h3>Cupom de Desconto</h3>
+                </div>
+
+                <form id="form-cupom">
+                    <input type="text" id="cupom" placeholder="INSIRA SEU CUPOM Ex: MonkeyStore10">
+                    <button type="submit">APLICAR</button>
+                </form>
+
+                <p id="mensagem-cupom"></p>
+
+            </div>
+
+        </section>
+
+        <div class="linha-final"></div>
+
+    </main>
+
+    <script src="Carrinho.js"></script>
+
+</body>
+</html>
