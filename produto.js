@@ -55,7 +55,6 @@ if (!p) {
       </div>
     </div>`;
 
-  // Galeria com animação de deslize
   const img = document.getElementById("imgGrande");
   const minis = document.querySelectorAll(".mini");
   const semAnimacao = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -100,7 +99,6 @@ if (!p) {
     setTimeout(() => (btnCarrinho.innerHTML = `${ICONES.cart} Adicionar ao carrinho`), 1500);
   };
 
-  // Favoritos
   const btnFav = document.getElementById("addFav");
   const pintaFav = () => {
     const fav = favs().includes(p.id);

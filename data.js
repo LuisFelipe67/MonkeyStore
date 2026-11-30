@@ -1,4 +1,3 @@
-// Se uma imagem não carregar, usa o processador.png no lugar
 document.addEventListener("error", (e) => {
   const el = e.target;
   if (el.tagName !== "IMG" || el.dataset.falhou) return;
@@ -6,7 +5,6 @@ document.addEventListener("error", (e) => {
   el.src = "imagens/processador.png";
 }, true);
 
-// Ícones (SVG)
 const svg = (d) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICONES = {
   cart: svg('<path d="M3 4h3l2 12h10l2-8H7"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/>'),
@@ -19,9 +17,6 @@ const ICONES = {
   gauge: svg('<path d="M4 18a9 9 0 1116 0"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.2" fill="currentColor"/>'),
 };
 
-// Preços e dados técnicos são exemplos: troque pelos reais (ou por uma API).
-// Imagens: imagens/produtos/<slug>.png e imagens/produtos/<slug>-2.png
-// Colunas: slug, nome, marca, geração, preço, preço antigo, núcleos, threads, GHz, nota, avaliações, popularidade
 const DADOS = [
   ["ryzen-5-5600gt", "Processador Ryzen 5 5600GT", "AMD", "Ryzen 5000", 899.9, 1099.9, 6, 12, 4.6, 4.6, 210, 80],
   ["ryzen-7-9800x3d", "Processador Ryzen 9800X3D", "AMD", "Ryzen 9000", 3899.9, 4299.9, 8, 16, 5.2, 4.9, 540, 100],

@@ -5,7 +5,6 @@ const busca = (new URLSearchParams(location.search).get("q") || "").toLowerCase(
 
 $("#ico-filtro").insertAdjacentHTML("afterbegin", ICONES.filtro);
 
-// Monta os checkboxes de marca e geração com a contagem de produtos
 const conta = (campo, valor) => PRODUTOS.filter((p) => p[campo] === valor).length;
 const marcas = [...new Set(PRODUTOS.map((p) => p.marca))];
 $("#f-marca").insertAdjacentHTML("beforeend", marcas.map((m) =>

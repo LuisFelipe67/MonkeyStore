@@ -22,7 +22,6 @@ button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--roxo-claro); outline-offset: 2px; }
 
-/* ---------- Comum ---------- */
 
 .crumb {
   max-width: 1400px;
@@ -64,7 +63,6 @@ button { cursor: pointer; }
   height: 14px;
 }
 
-/* ---------- Listagem ---------- */
 
 .banner {
   max-width: 1400px;
@@ -107,7 +105,6 @@ button { cursor: pointer; }
   align-items: start;
 }
 
-/* Filtro fixo */
 
 .filtros-wrap {
   position: sticky;
@@ -277,7 +274,6 @@ button { cursor: pointer; }
   margin-bottom: 10px;
 }
 
-/* ---------- Produto ---------- */
 
 .produto {
   display: grid;
@@ -361,7 +357,6 @@ button { cursor: pointer; }
   object-fit: contain;
 }
 
-/* Coluna das informações */
 
 .info {
   display: flex;
@@ -518,7 +513,6 @@ button { cursor: pointer; }
 
 .btn--vazado.ativo svg { fill: var(--roxo-claro); }
 
-/* ---------- Responsivo ---------- */
 
 @media (max-width: 1000px) {
   .grade { grid-template-columns: repeat(2, 1fr); }

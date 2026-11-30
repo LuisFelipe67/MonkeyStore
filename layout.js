@@ -1,4 +1,3 @@
-// Se uma imagem não carregar: esconde a logo ou usa a imagem de processador no lugar
 document.addEventListener("error", (e) => {
   const el = e.target;
   if (el.tagName !== "IMG" || el.dataset.falhou) return;

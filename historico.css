@@ -7,7 +7,6 @@
     line-height: 1.4;
 }
 
-/* Cabeçalho */
 
 .historico__topo {
     display: flex;
@@ -64,7 +63,6 @@
     height: 115px;
 }
 
-/* Lista de pedidos */
 
 .historico__lista {
     display: flex;
@@ -72,7 +70,6 @@
     gap: 16px;
 }
 
-/* Cartão do pedido */
 
 .pedido {
     background: #15151d;
@@ -86,7 +83,6 @@
     border-color: #51416d;
 }
 
-/* Cabeçalho do pedido */
 
 .pedido__topo {
     display: flex;
@@ -119,7 +115,6 @@
     gap: 5px;
 }
 
-/* Status */
 
 .pedido__status-area {
     display: flex;
@@ -280,7 +275,6 @@
     background: rgba(124, 58, 237, .17);
 }
 
-/* Informações adicionais */
 
 .pedido__extra {
     display: none;
