@@ -1,0 +1,209 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0b0b0e;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+
+.conta-pagina {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+/* CARD */
+
+.conta-card {
+    width: 500px;
+    background: #17161d;
+    border: 1px solid #302e37;
+    border-radius: 9px;
+    padding: 40px 22px 22px;
+}
+
+/* TÍTULO */
+
+.conta-titulo {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.conta-titulo__nome {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.conta-titulo__subtitulo {
+    font-size: 14px;
+    color: #eeeeee;
+}
+
+/* MENSAGEM DE ERRO */
+
+.conta-msg-erro {
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.5);
+    color: #FCA5A5;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+/* CAMPOS DUPLOS */
+
+.conta-campos-duplos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px 22px;
+    margin-bottom: 30px;
+}
+
+/* INPUTS */
+
+.conta-input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+
+    background: transparent;
+    border: 1px solid #55525c;
+    border-radius: 4px;
+
+    color: #ffffff;
+    font-size: 13px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.conta-input::placeholder {
+    color: #eeeeee;
+}
+
+.conta-input:focus {
+    border-color: #873cff;
+    box-shadow: 0 0 5px rgba(135, 60, 255, 0.2);
+}
+
+/* CAMPOS COMPLETOS */
+
+.conta-campo-completo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* SALVAR SENHA */
+
+.conta-salvar-senha {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.conta-salvar-senha__input {
+    width: 16px;
+    height: 16px;
+
+    accent-color: #873cff;
+    cursor: pointer;
+}
+
+.conta-salvar-senha__rotulo {
+    font-size: 13px;
+    color: #eeeeee;
+    cursor: pointer;
+}
+
+/* BOTÃO */
+
+.conta-botao {
+    width: 100%;
+    height: 40px;
+
+    background: #8139ed;
+    border: none;
+    border-radius: 6px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.conta-botao:hover {
+    background: #7028dc;
+    box-shadow: 0 0 12px rgba(129, 57, 237, 0.3);
+}
+
+/* VOLTAR LOGIN */
+
+.conta-voltar {
+    display: block;
+    text-align: center;
+
+    margin-top: 16px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.conta-voltar:hover {
+    color: #963fff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 550px) {
+
+    .conta-pagina {
+        padding: 20px;
+    }
+
+    .conta-card {
+        width: 100%;
+        padding: 32px 18px 20px;
+    }
+
+    .conta-titulo__nome {
+        font-size: 21px;
+    }
+
+    .conta-campos-duplos {
+        gap: 14px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .conta-campos-duplos {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+}
