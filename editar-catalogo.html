@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monkey Store | Editar Catálogo</title>
+
+    <link rel="stylesheet" href="editar-catalogo.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topo">
+
+        <!-- CABEÇALHO -->
+
+        <header class="cabecalho">
+
+            <div class="administrador">
+
+                <div class="avatar">C</div>
+
+                <div class="usuario">
+                    <span>Administrador</span>
+                    <p>Carlos</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="titulo">
+
+            <div class="titulo-texto">
+
+                <a href="painel-produtos.html">
+                    Voltar para Produtos
+                </a>
+
+                <h1>Editar <span>Catálogo</span></h1>
+
+                <p>
+                    Personalize os itens que aparecem no
+                    catálogo da página inicial.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="container">
+
+        <!-- LADO ESQUERDO -->
+
+        <div class="lado-esquerdo">
+
+            <!-- CONFIGURAÇÕES -->
+
+            <section class="painel configuracoes">
+
+                <div class="titulo-painel">
+
+                    
+                        <img src="Group 8.png" alt="">
+                    </i>
+
+                    <h2>Configurações do catálogo</h2>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="titulo-secao">
+                        Título da Seção
+                    </label>
+
+                    <input
+                        type="text"
+                        id="titulo-secao"
+                        value="Categorias em destaque."
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="descricao">
+                        Descrição (opcional)
+                    </label>
+
+                    <textarea
+                        id="descricao"
+                        maxlength="200"
+                    >Explore nossas categorias e encontre o que voce precisa.</textarea>
+
+                    <span class="contador">55/200</span>
+
+                </div>
+
+            </section>
+
+            <!-- STATUS DA SEÇÃO -->
+
+            <section class="painel status-secao">
+
+                <h3>Status da Seção</h3>
+
+                <div class="status">
+
+                    <label class="interruptor">
+
+                        <input type="checkbox" aria-label="Ativar seção de catálogo" checked>
+
+                        <span class="alternador"></span>
+
+                    </label>
+
+                    <p>
+                        Ativar seção de catálogo na tela inicial
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- LADO DIREITO -->
+
+        <section class="painel categorias">
+
+            <div class="titulo-painel">
+
+                <i class="fa-regular fa-image"></i>
+
+                <h2>Ícones das categorias</h2>
+
+            </div>
+
+            <div class="grade-categorias">
+
+                <!-- PROCESSADORES -->
+
+                <div class="categoria">
+
+                    <img src="image 20.png" alt="Processador">
+
+                    <span>Processadores</span>
+
+                </div>
+
+                <!-- PLACAS DE VÍDEO -->
+
+                <div class="categoria">
+
+                    <img src="image 23.png" alt="Placa de vídeo">
+
+                    <span>Placas de vídeo</span>
+
+                </div>
+
+                <!-- MEMÓRIA RAM -->
+
+                <div class="categoria">
+
+                    <img src="image 24.png" alt="Memória RAM">
+
+                    <span>Memória RAM</span>
+
+                </div>
+
+                <!-- PERIFÉRICOS -->
+
+                <div class="categoria">
+
+                    <img src="image 32.png" alt="Periféricos">
+
+                    <span>Periféricos</span>
+
+                </div>
+
+                <!-- FONTES -->
+
+                <div class="categoria">
+
+                    <img src="image 37.png" alt="Fonte">
+
+                    <span>Fontes</span>
+
+                </div>
+
+                <!-- PLACAS-MÃE -->
+
+                <div class="categoria">
+
+                    <img src="image 39.png" alt="Placa-mãe">
+
+                    <span>Placas-Mãe</span>
+
+                </div>
+
+                <!-- MONITORES -->
+
+                <div class="categoria">
+
+                    <img src="image 49.png" alt="Monitor">
+
+                    <span>Monitores</span>
+
+                </div>
+
+                <!-- REFRIGERAÇÃO -->
+
+                <div class="categoria">
+
+                    <img src="image 52.png" alt="Refrigeração">
+
+                    <span>Refrigeração</span>
+
+                </div>
+
+                <!-- ACESSÓRIOS -->
+
+                <div class="categoria">
+
+                    <img src="image 53.png" alt="Acessórios">
+
+                    <span>Acessórios</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

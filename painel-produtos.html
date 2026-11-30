@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monkey Store | Produtos da Loja</title>
+
+    <link rel="stylesheet" href="painel-produtos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topo">
+
+        <!-- CABEÇALHO -->
+
+        <header class="cabecalho">
+
+            <div class="administrador">
+
+                <div class="avatar">C</div>
+
+                <div class="usuario">
+                    <span>Administrador</span>
+                    <p>Carlos</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="titulo">
+
+            <div class="titulo-texto">
+
+                <span>Gerenciamento de Produtos</span>
+
+                <h1>Produtos da <strong>Loja</strong></h1>
+
+                <p>
+                    Edite, adicione ou remova os produtos
+                    exibidos na página inicial.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MENU -->
+
+    <nav class="menu">
+
+        <a href="painel-produtos.html" class="selecionado">
+            <i class="fa-solid fa-cube"></i>
+            Produtos
+        </a>
+
+        <a href="clientes.html">
+            <i class="fa-solid fa-user-group"></i>
+            Clientes
+        </a>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- PESQUISA E ADICIONAR PRODUTO -->
+
+        <div class="ferramentas">
+
+            <div class="pesquisa">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Buscar por nome do Produto..."
+                >
+
+            </div>
+
+            <a href="cadastrar-produto.html" class="adicionar">
+
+                <i class="fa-solid fa-plus"></i>
+                Adicionar Produto
+
+            </a>
+
+        </div>
+
+        <!-- LISTA DE PRODUTOS -->
+
+        <section class="produtos">
+
+            <!-- PRODUTO 1 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 49 (1).png" alt="Monitor Gamer">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Monitor Gamer Pichau Nexus S362,
+                        27 Pol, IPS, 360Hz.
+                    </h3>
+
+                    <p class="preco">R$ 1.189,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=1" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 2 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 55.png" alt="Processador Ryzen">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Processador AMD Ryzen 5 5600GT,
+                        3.6 GHz (4.6GHz Max Turbo)
+                    </h3>
+
+                    <p class="preco">R$ 889,90</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=2" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 3 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 49 (3).png" alt="Gabinete Gamer">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Gabinete Gamer Kalkan Asgard,
+                        Mid Tower, ATX, KLK00040.
+                    </h3>
+
+                    <p class="preco">R$ 329,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=3" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 4 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 49 (2).png" alt="Placa de vídeo RTX 3060">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Placa de Vídeo RTX 3060 Windforce
+                        OC 12G (rev. 2.0).
+                    </h3>
+
+                    <p class="preco">R$ 2.249,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=4" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 5 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 74 (2).png" alt="Processador Intel">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Processador Intel Core i5-14600KF,
+                        3.5GHz (5.3 GHz Max Turbo).
+                    </h3>
+
+                    <p class="preco">R$ 1.399,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=5" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 6 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 49 (4).png" alt="Mouse Gamer Logitech">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Mouse Gamer Sem Fio Logitech G PRO 2
+                        com Lightspeed.
+                    </h3>
+
+                    <p class="preco">R$ 599,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=6" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 7 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 74 (1).png" alt="Air Cooler Gamer">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Air Cooler Gamer Husky Alisius 200,
+                        ARGB, AMD/INTEL, 120mm, 220W.
+                    </h3>
+
+                    <p class="preco">R$ 102,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=7" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUTO 8 -->
+
+            <div class="produto">
+
+                <span class="status">● Ativo</span>
+
+                <div class="imagem">
+                    <img src="image 74.png" alt="Memória RAM">
+                </div>
+
+                <div class="informacoes">
+
+                    <h3>
+                        Memória DDR4 Kingston Fury Beast RGB
+                    </h3>
+
+                    <p class="preco">R$ 6.394,99</p>
+
+                    <div class="botoes">
+
+                        <a href="editar-produto.html?id=8" class="editar">
+                            <i class="fa-solid fa-pencil"></i>
+                            Editar
+                        </a>
+
+                        <button class="excluir">
+                            <i class="fa-regular fa-trash-can"></i>
+                            Excluir
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
