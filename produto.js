@@ -1,3 +1,4 @@
+
 const id = Number(new URLSearchParams(location.search).get("id"));
 const p = PRODUTOS.find((x) => x.id === id);
 const raiz = document.getElementById("produto");
@@ -12,7 +13,11 @@ if (!p) {
   document.title = `${titulo} | Monkey Store`;
   crumb.innerHTML = `${base} &gt; <strong>${titulo}</strong>`;
 
-  const imgs = [`imagens/produtos/${p.slug}.png`, `imagens/produtos/${p.slug}-2.png`];
+  const imgs = [
+    `imagens/produtos/${p.id}.png`,
+    `imagens/produtos/${p.id}-2.png`
+  ];
+
   const desconto = Math.round((1 - p.preco / p.antigo) * 100);
   const favs = () => JSON.parse(localStorage.getItem("favoritos") || "[]");
 
@@ -66,21 +71,30 @@ if (!p) {
   const ir = (i, dir) => {
     i = (i + imgs.length) % imgs.length;
     if (i === atual || animando) return;
-    if (semAnimacao) { atual = i; img.src = imgs[i]; marca(); return; }
+
+    if (semAnimacao) {
+      atual = i;
+      img.src = imgs[i];
+      marca();
+      return;
+    }
 
     animando = true;
     const sai = img.animate(
       [{ transform: "translateX(0)", opacity: 1 }, { transform: `translateX(${-dir * 80}px)`, opacity: 0 }],
       { duration: 200, easing: "ease-in", fill: "forwards" }
     );
+
     sai.onfinish = () => {
       atual = i;
       img.src = imgs[i];
       marca();
+
       const entra = img.animate(
         [{ transform: `translateX(${dir * 80}px)`, opacity: 0 }, { transform: "translateX(0)", opacity: 1 }],
         { duration: 260, easing: "ease-out" }
       );
+
       sai.cancel();
       entra.onfinish = () => (animando = false);
     };
@@ -88,11 +102,18 @@ if (!p) {
 
   document.getElementById("ant").onclick = () => ir(atual - 1, -1);
   document.getElementById("prox").onclick = () => ir(atual + 1, 1);
-  minis.forEach((m) => (m.onclick = () => { const i = Number(m.dataset.i); ir(i, i > atual ? 1 : -1); }));
+
+  minis.forEach((m) => {
+    m.onclick = () => {
+      const i = Number(m.dataset.i);
+      ir(i, i > atual ? 1 : -1);
+    };
+  });
+
   marca();
 
-  // Carrinho (guarda a quantidade no navegador; ligue ao seu carrinho depois)
   const btnCarrinho = document.getElementById("addCarrinho");
+
   btnCarrinho.onclick = () => {
     localStorage.setItem("carrinho", Number(localStorage.getItem("carrinho") || 0) + 1);
     btnCarrinho.innerHTML = "Adicionado ✓";
@@ -100,15 +121,18 @@ if (!p) {
   };
 
   const btnFav = document.getElementById("addFav");
+
   const pintaFav = () => {
     const fav = favs().includes(p.id);
     btnFav.innerHTML = `${ICONES.heart} ${fav ? "Remover dos favoritos" : "Adicionar aos favoritos"}`;
     btnFav.classList.toggle("ativo", fav);
   };
+
   btnFav.onclick = () => {
     const l = favs();
     localStorage.setItem("favoritos", JSON.stringify(l.includes(p.id) ? l.filter((x) => x !== p.id) : [...l, p.id]));
     pintaFav();
   };
+
   pintaFav();
 }
