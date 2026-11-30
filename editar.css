@@ -1,0 +1,580 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d0d11;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+input,
+select,
+textarea,
+button {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    height: 85px;
+    padding: 15px 3%;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    background: #111014;
+    border-bottom: 1px solid #303036;
+}
+
+.administrador {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #54247c;
+    border-radius: 50%;
+
+    font-size: 28px;
+}
+
+.usuario span {
+    font-size: 13px;
+    color: #bcb5c5;
+    letter-spacing: 2px;
+}
+
+.usuario p {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+/* TÍTULO */
+
+.titulo {
+    position: relative;
+    width: 100%;
+    padding: 35px 3% 25px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0d0d11 5%,
+            #0d0d1190 50%,
+            #0d0d1120
+        ),
+        url("image\ 2.png");
+
+    background-size: cover;
+    background-position: center;
+
+    border-bottom: 2px solid #7C3AED80;
+}
+
+.titulo-texto {
+    border-left: 5px solid #7C3AED;
+    padding-left: 28px;
+}
+
+.titulo a {
+    color: #7C3AED;
+    font-size: 15px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.titulo a:hover {
+    color: #ad83ff;
+}
+
+.titulo h1 {
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-top: 8px;
+}
+
+.titulo h1 span {
+    color: #7C3AED;
+}
+
+.titulo p {
+    color: #c4c4c4;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.container {
+    width: 100%;
+    padding: 28px 3%;
+}
+
+.formulario {
+    width: 100%;
+}
+
+.informacoes {
+    display: grid;
+    grid-template-columns: 29% 1fr;
+    gap: 4%;
+    align-items: start;
+}
+
+/* CARD DA IMAGEM */
+
+.card-imagem {
+    width: 100%;
+    padding: 15px 20px;
+
+    background: #191919;
+
+    border: 1px solid #505050;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-imagem h3 {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    margin-bottom: 24px;
+}
+
+.card-imagem h3 i {
+    font-size: 25px;
+    color: #7C3AED;
+}
+
+/* IMAGEM DO MONITOR */
+
+.imagem-produto {
+    width: 85%;
+    height: 260px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #333333;
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+
+    padding: 8px;
+
+    object-fit: contain;
+}
+
+/* BOTÃO ALTERAR IMAGEM */
+
+.alterar-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 6px 16px;
+    margin-top: 12px;
+
+    color: #7C3AED;
+    background: transparent;
+
+    border: 1px solid #7C3AED;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.alterar-imagem:hover {
+    background: #7C3AED;
+    color: white;
+}
+
+.formatos {
+    font-size: 10px;
+    color: #aaaaaa;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* CAMPOS DO PRODUTO */
+
+.campos {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label {
+    font-size: 12px;
+    color: #dddddd;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 38px;
+
+    padding: 8px 12px;
+
+    color: #ffffff;
+    background: #0d0d11;
+
+    border: 1px solid #35353b;
+    border-radius: 6px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #7C3AED;
+    box-shadow: 0 0 10px #7C3AED25;
+}
+
+/* CAMPOS DE PREÇO */
+
+.campo-preco {
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #35353b;
+    height: 38px;
+}
+
+.campo-preco span {
+    height: 38px;
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #641ce5;
+    color: white;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.campo-preco input {
+    border: none;
+    background: transparent;
+
+    font-weight: 600;
+    padding-left: 16px;
+}
+
+.campo-preco:focus-within {
+    border-color: #7C3AED;
+}
+
+/* CATEGORIA */
+
+.campo-categoria {
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #35353b;
+    border-radius: 6px;
+
+    padding-left: 10px;
+}
+
+.campo-categoria i {
+    font-size: 19px;
+    color: white;
+}
+
+.campo-categoria select {
+    border: none;
+    font-size: 12px;
+    letter-spacing: 0;
+    cursor: pointer;
+}
+
+.campo-categoria option {
+    background: #19191f;
+    color: white;
+}
+
+/* STATUS */
+
+.campo-status {
+    margin-top: 15px;
+}
+
+.campo-status p {
+    font-size: 12px;
+    color: #dddddd;
+    margin-bottom: 10px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+
+    width: 43px;
+    height: 29px;
+}
+
+.switch input {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+
+    background: #555555;
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+
+    position: absolute;
+    width: 22px;
+    height: 22px;
+
+    left: 4px;
+    top: 3.5px;
+
+    background: #dddddd;
+    border-radius: 50%;
+
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #36bf53;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(13px);
+}
+
+.switch input:focus-visible + .slider {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+/* DESCRIÇÃO DO PRODUTO */
+
+.descricao {
+    width: 100%;
+    margin-top: 32px;
+    padding: 12px 30px 8px;
+
+    background: #101014;
+
+    border: 1px solid #35353b;
+    border-radius: 4px;
+}
+
+.descricao label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.descricao label i {
+    color: #7C3AED;
+    font-size: 22px;
+}
+
+.descricao textarea {
+    width: 100%;
+    height: 120px;
+
+    padding: 25px 18px;
+
+    background: #030303;
+    color: white;
+
+    border: 1px solid #454545;
+    border-radius: 3px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    resize: vertical;
+    outline: none;
+}
+
+.descricao textarea:focus {
+    border-color: #7C3AED;
+}
+
+.contador {
+    text-align: right;
+    color: #bcbcbc;
+    font-size: 13px;
+}
+
+/* BOTÕES INFERIORES */
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 28px;
+    margin-top: 40px;
+}
+
+.cancelar,
+.salvar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-width: 155px;
+    padding: 8px 16px;
+
+    border: 1px solid #7C3AED;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancelar {
+    background: transparent;
+    color: #7C3AED;
+}
+
+.cancelar i {
+    font-size: 20px;
+    color: white;
+}
+
+.cancelar:hover {
+    background: #7C3AED20;
+}
+
+.salvar {
+    background: #7C3AED;
+    color: white;
+}
+
+.salvar i {
+    font-size: 20px;
+}
+
+.salvar:hover {
+    background: #9258ff;
+    box-shadow: 0 0 20px #7C3AED50;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .informacoes {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .titulo h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .titulo-texto {
+        padding-left: 15px;
+    }
+
+    .card-imagem {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .descricao {
+        padding: 15px;
+    }
+
+    .descricao textarea {
+        height: 180px;
+        font-size: 13px;
+    }
+
+    .botoes {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .cancelar,
+    .salvar {
+        flex: 1;
+        min-width: 130px;
+    }
+}

@@ -1,0 +1,545 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+input,
+select,
+button {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* FUNDO ROXO */
+
+.topo {
+    background-color: #0d0d11;
+    background-image: url("img/fundo-roxo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    height: 75px;
+
+    padding: 12px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    border-bottom: 1px solid #303036;
+}
+
+.administrador {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+
+    background: #54247c;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 26px;
+}
+
+.usuario span {
+    color: #ccc;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.usuario p {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* TÍTULO */
+
+.titulo {
+    padding: 30px 2% 20px;
+}
+
+.titulo-texto {
+    border-left: 4px solid #7C3AED;
+    padding-left: 25px;
+}
+
+.titulo-texto span {
+    color: #7C3AED;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.titulo h1 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 4px;
+
+    margin: 10px 0;
+}
+
+.titulo p {
+    color: #bbb;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 6px 2.5%;
+
+    background: #0d0d11;
+
+    border-top: 1px solid #303036;
+    border-bottom: 1px solid #7C3AED;
+}
+
+.menu a {
+    min-width: 125px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 9px 20px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.menu a i {
+    font-size: 22px;
+}
+
+.menu .selecionado {
+    background: #7C3AED;
+}
+
+.menu a:hover {
+    background: #7C3AED80;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.container {
+    width: 100%;
+    padding: 30px 5.5% 40px;
+}
+
+/* CARDS DE ESTATÍSTICAS */
+
+.estatisticas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px;
+
+    margin-bottom: 35px;
+}
+
+.card {
+    min-height: 215px;
+
+    padding: 25px 22px;
+
+    background: #050505;
+
+    border: 1px solid #ddd;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    border-color: #7C3AED;
+
+    box-shadow: 0 0 25px #7C3AED35;
+}
+
+/* ÍCONES DOS CARDS */
+
+.card .icone {
+    color: #9747ff;
+    font-size: 48px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 15px;
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+.card h2 {
+    font-size: clamp(21px, 2.5vw, 30px);
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+/* PORCENTAGEM VERDE */
+
+.crescimento {
+    color: #00ed24;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.crescimento i {
+    font-size: 14px;
+}
+
+/* FILTROS */
+
+.filtros {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+/* BARRA DE PESQUISA */
+
+.pesquisa {
+    flex: 1;
+    min-width: 0;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 15px;
+
+    background: #08080c;
+
+    border: 1px solid #35353b;
+    border-radius: 7px;
+}
+
+.pesquisa i {
+    font-size: 16px;
+    color: #aaa;
+}
+
+.pesquisa input {
+    width: 100%;
+
+    background: transparent;
+    color: white;
+
+    border: none;
+    outline: none;
+
+    font-size: 12px;
+}
+
+.pesquisa input::placeholder {
+    color: #aaa;
+}
+
+.pesquisa:focus-within {
+    border-color: #7C3AED;
+}
+
+/* SELETORES */
+
+.filtros select {
+    height: 36px;
+
+    padding: 0 10px;
+
+    background: #050505;
+    color: white;
+
+    border: 1px solid #555;
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+.filtros select:focus {
+    border-color: #7C3AED;
+}
+
+.filtros select option {
+    background: #16161e;
+}
+
+/* TABELA */
+
+.tabela-container {
+    width: 100%;
+    padding: 0 1.5%;
+
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+
+    border-collapse: collapse;
+
+    text-align: center;
+}
+
+/* CABEÇALHO DA TABELA */
+
+thead {
+    background: #681ce0;
+}
+
+thead th {
+    padding: 22px 15px;
+
+    font-size: 22px;
+    font-weight: 600;
+}
+
+thead th:first-child {
+    border-radius: 20px 0 0 0;
+}
+
+thead th:last-child {
+    border-radius: 0 20px 0 0;
+}
+
+/* LINHAS DA TABELA */
+
+tbody td {
+    padding: 23px 12px;
+
+    border-bottom: 1px solid #555;
+
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #7C3AED12;
+}
+
+/* STATUS DOS PEDIDOS */
+
+.status {
+    display: inline-block;
+
+    min-width: 110px;
+
+    padding: 7px 10px;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* PROCESSANDO */
+
+.processando {
+    background: #8739ff;
+    color: white;
+}
+
+/* ENVIADO */
+
+.enviado {
+    background: #1000ff;
+    color: white;
+}
+
+/* ENTREGUE */
+
+.entregue {
+    background: #00ed00;
+    color: #050505;
+}
+
+/* PENDENTE */
+
+.pendente {
+    background: #ff0808;
+    color: white;
+}
+
+/* BOTÕES DE AÇÕES */
+
+.acoes {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+
+    padding-right: 25%;
+}
+
+.visualizar,
+.mais {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    color: #ddd;
+
+    border: none;
+
+    font-size: 28px;
+
+    transition: 0.3s;
+}
+
+.mais {
+    font-size: 25px;
+}
+
+.visualizar:hover,
+.mais:hover {
+    color: #9747ff;
+
+    transform: scale(1.1);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1100px) {
+
+    .estatisticas {
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    .card h3 {
+        font-size: 13px;
+    }
+
+    .card h2 {
+        font-size: 23px;
+    }
+
+    thead th {
+        font-size: 18px;
+    }
+
+    tbody td {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 25px 4%;
+    }
+
+    .titulo h1 {
+        font-size: 32px;
+    }
+
+    .titulo p {
+        font-size: 11px;
+    }
+
+    .estatisticas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card {
+        min-height: 180px;
+    }
+
+    .card .icone {
+        font-size: 38px;
+    }
+
+    .card h3 {
+        font-size: 12px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    .filtros {
+        flex-wrap: wrap;
+    }
+
+    .pesquisa {
+        flex: 1 1 100%;
+    }
+
+    .filtros select {
+        flex: 1;
+    }
+
+    .tabela-container {
+        padding: 0;
+    }
+}

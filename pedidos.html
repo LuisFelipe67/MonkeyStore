@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monkey Store | Pedidos</title>
+
+    <link rel="stylesheet" href="pedidos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topo">
+
+        <!-- CABEÇALHO -->
+
+        <header class="cabecalho">
+
+            <div class="administrador">
+
+                <div class="avatar">C</div>
+
+                <div class="usuario">
+                    <span>Administrador</span>
+                    <p>Carlos</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="titulo">
+
+            <div class="titulo-texto">
+
+                <span>Gerenciamento de Produtos</span>
+
+                <h1>Pedidos</h1>
+
+                <p>
+                    Edite, adicione ou remova os produtos
+                    exibidos na página inicial.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MENU -->
+
+    <nav class="menu">
+
+        <a href="produtos.html">
+            Produtos
+        </a>
+
+        <a href="pedidos.html" class="selecionado">
+            <i class="fa-solid fa-clipboard-list"></i>
+            Pedidos
+        </a>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- CARDS DE ESTATÍSTICAS -->
+
+        <section class="estatisticas">
+
+            <div class="card">
+
+                <i class="fa-solid fa-cart-shopping icone"></i>
+
+                <h3>Total de pedidos</h3>
+
+                <h2>247</h2>
+
+                <span class="crescimento">
+                    <i class="fa-solid fa-arrow-up"></i> +12%
+                </span>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-regular fa-circle-check icone"></i>
+
+                <h3>Pedidos Concluídos</h3>
+
+                <h2>221</h2>
+
+                <span class="crescimento">
+                    <i class="fa-solid fa-arrow-up"></i> 10%
+                </span>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-regular fa-clock icone"></i>
+
+                <h3>Pedidos pendentes</h3>
+
+                <h2>18</h2>
+
+                <span class="crescimento">
+                    <i class="fa-solid fa-arrow-up"></i> +5%
+                </span>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-dollar-sign icone"></i>
+
+                <h3>Faturamento Total</h3>
+
+                <h2>R$ 62.893</h2>
+
+                <span class="crescimento">
+                    <i class="fa-solid fa-arrow-up"></i> +18%
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- PESQUISA E FILTROS -->
+
+        <section class="filtros">
+
+            <div class="pesquisa">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Buscar por nome do Produto..."
+                >
+
+            </div>
+
+            <select name="status">
+
+                <option>Todos os status</option>
+                <option>Processando</option>
+                <option>Enviado</option>
+                <option>Entregue</option>
+                <option>Pendente</option>
+
+            </select>
+
+            <select name="periodo">
+
+                <option>Últimos 30 dias</option>
+                <option>Últimos 7 dias</option>
+                <option>Últimos 90 dias</option>
+                <option>Todos os pedidos</option>
+
+            </select>
+
+        </section>
+
+        <!-- TABELA DE PEDIDOS -->
+
+        <section class="tabela-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Pedido</th>
+                        <th>Cliente</th>
+                        <th>Data</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>#10247</td>
+                        <td>Lucas F.</td>
+
+                        <td>
+                            10/11/26<br>
+                            14:32
+                        </td>
+
+                        <td>R$1.249,90</td>
+
+                        <td>
+                            <span class="status processando">
+                                Processando
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#10248</td>
+                        <td>Maria L.</td>
+
+                        <td>
+                            10/11/26<br>
+                            15:53
+                        </td>
+
+                        <td>R$3.449,99</td>
+
+                        <td>
+                            <span class="status enviado">
+                                Enviado
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+
+                                <button class="visualizar" aria-label="Visualizar pedido">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#10249</td>
+                        <td>Fabio C.</td>
+
+                        <td>
+                            11/11/26<br>
+                            9:26
+                        </td>
+
+                        <td>R$223,54</td>
+
+                        <td>
+                            <span class="status entregue">
+                                Entregue
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+
+                                <button class="visualizar" aria-label="Visualizar pedido">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#10250</td>
+                        <td>Jânia V.</td>
+
+                        <td>
+                            11/11/26<br>
+                            12:47
+                        </td>
+
+                        <td>R$5.638,90</td>
+
+                        <td>
+                            <span class="status pendente">
+                                Pendente
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+
+                                <button class="visualizar" aria-label="Visualizar pedido">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#10251</td>
+                        <td>Mário M.</td>
+
+                        <td>
+                            11/11/26<br>
+                            16:42
+                        </td>
+
+                        <td>R$2.333,99</td>
+
+                        <td>
+                            <span class="status enviado">
+                                Enviado
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+
+                                <button class="visualizar" aria-label="Visualizar pedido">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>#10252</td>
+                        <td>Marcos S.</td>
+
+                        <td>
+                            12/11/26<br>
+                            15:15
+                        </td>
+
+                        <td>R$8.844,99</td>
+
+                        <td>
+                            <span class="status entregue">
+                                Entregue
+                            </span>
+                        </td>
+
+                        <td>
+                            <div class="acoes">
+
+                                <button class="visualizar" aria-label="Visualizar pedido">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                                <button class="mais" aria-label="Mais opções">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+
+                            </div>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

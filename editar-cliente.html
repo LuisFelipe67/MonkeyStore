@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monkey Store | Clientes</title>
+
+    <link rel="stylesheet" href="editar-cliente.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topo">
+
+        <header class="cabecalho">
+            <div class="administrador">
+                <div class="avatar-admin">C</div>
+
+                <div>
+                    <span>Administrador</span>
+                    <p>Carlos</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="titulo">
+            <div class="titulo-texto">
+
+                <span>Gerenciamento de Produtos</span>
+
+                <h1>Clientes da <strong>Loja</strong></h1>
+
+                <p>
+                    Visualize, edite ou remova os clientes
+                    cadastrados na sua loja.
+                </p>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- MENU -->
+
+    <nav class="menu">
+
+        <a href="produtos.html">
+            <i class="fa-solid fa-cube"></i>
+            Produtos
+        </a>
+
+        <a href="clientes.html" class="selecionado">
+            <i class="fa-solid fa-user-group"></i>
+            Clientes
+        </a>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- PESQUISA E FILTRO -->
+
+        <div class="filtros">
+
+            <div class="pesquisa">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="pesquisar"
+                    placeholder="Buscar por nome, email ou ID..."
+                >
+            </div>
+
+            <select id="filtro-status">
+                <option value="todos">Todos os clientes</option>
+                <option value="Ativo">Clientes ativos</option>
+                <option value="Inativo">Clientes inativos</option>
+            </select>
+
+        </div>
+
+        <!-- TABELA DE CLIENTES -->
+
+        <div class="tabela-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Email</th>
+                        <th>Data de cadastro</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-clientes">
+                    <!-- Clientes adicionados pelo JavaScript -->
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="quantidade" id="quantidade"></p>
+
+    </main>
+
+    <!-- MODAL EDITAR CLIENTE -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-conteudo">
+
+            <div class="modal-titulo">
+
+                <i class="fa-regular fa-user"></i>
+
+                <h2><span>E</span>ditar Cliente</h2>
+
+            </div>
+
+            <form id="form-editar">
+
+                <div class="modal-corpo">
+
+                    <!-- FOTO DO CLIENTE -->
+
+                    <div class="foto-cliente">
+
+                        <div class="foto-perfil">
+
+                            <i class="fa-solid fa-user" id="icone-perfil"></i>
+
+                            <img id="foto-preview" alt="Foto do cliente" hidden>
+
+                        </div>
+
+                        <label for="foto" class="alterar-foto">
+
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                            Alterar Foto
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="foto"
+                            accept="image/*"
+                            hidden
+                        >
+
+                    </div>
+
+                    <!-- INFORMAÇÕES -->
+
+                    <div class="campos">
+
+                        <div class="campo">
+
+                            <label for="nome">Nome Completo</label>
+
+                            <input type="text" id="nome" required>
+
+                        </div>
+
+                        <div class="campo">
+
+                            <label for="email">Email</label>
+
+                            <input type="email" id="email" required>
+
+                        </div>
+
+                        <div class="campos-linha">
+
+                            <div class="campo">
+
+                                <label for="data">Data de cadastro</label>
+
+                                <input type="date" id="data" required>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label>Status</label>
+
+                                <div class="status-editar">
+
+                                    <label class="switch">
+
+                                        <input
+                                            type="checkbox"
+                                            id="status"
+                                            aria-label="Cliente ativo"
+                                        >
+
+                                        <span class="slider"></span>
+
+                                    </label>
+
+                                    <span id="texto-status">Ativo</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTÕES DO MODAL -->
+
+                <div class="modal-botoes">
+
+                    <button
+                        type="button"
+                        class="cancelar"
+                        onclick="fecharModal()"
+                    >
+                        <i class="fa-solid fa-xmark"></i>
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="salvar">
+
+                        <i class="fa-regular fa-floppy-disk"></i>
+
+                        Salvar Alterações
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script-cliente.js"></script>
+
+</body>
+</html>
