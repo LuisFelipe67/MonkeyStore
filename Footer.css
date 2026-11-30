@@ -1,0 +1,225 @@
+/* footer.css - Rodapé Monkey Store */
+
+.ms-footer {
+  --preto-profundo: #0B0B0F;
+  --grafite-escuro: #15151D;
+  --cinza-grafite: #242430;
+  --roxo-principal: #7C3AED;
+  --roxo-neon: #A855F7;
+  --lilas-claro: #EDE9FE;
+  --branco-suave: #F5F5F7;
+  --cinza-secundario: #A1A1AA;
+
+  background: var(--preto-profundo);
+  color: var(--branco-suave);
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  position: relative;
+}
+
+.ms-footer *,
+.ms-footer *::before,
+.ms-footer *::after { box-sizing: border-box; }
+
+/* linhas com degradê roxo */
+.ms-footer__line {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, var(--roxo-principal), var(--roxo-neon), var(--roxo-principal), transparent);
+  opacity: .8;
+}
+
+.ms-footer__main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 28px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Marca ---------- */
+.ms-footer__brand {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.ms-footer__logo-img {
+  width: 68px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.ms-footer__logo-text {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--branco-suave);
+}
+
+.ms-footer__logo-text span { color: var(--roxo-principal); }
+
+.ms-footer__slogan {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.4;
+  letter-spacing: 1.5px;
+  color: var(--branco-suave);
+  margin: 14px 0 20px;
+}
+
+.ms-footer__social {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ms-footer__social a {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--preto-profundo);
+  border: 1px solid var(--cinza-grafite);
+  color: var(--branco-suave);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  text-decoration: none;
+  transition: all .25s ease;
+}
+
+.ms-footer__social a:hover {
+  background: var(--roxo-principal);
+  border-color: var(--roxo-neon);
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px rgba(168, 85, 247, .5);
+}
+
+/* ---------- Newsletter ---------- */
+.ms-footer__news { max-width: 420px; width: 100%; }
+
+.ms-footer__news-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: 1.5px;
+  margin: 0 0 14px;
+  padding-bottom: 4px;
+  display: inline-block;
+  border-bottom: 1px solid var(--roxo-principal);
+  color: var(--branco-suave);
+}
+
+.ms-footer__news-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.35;
+  letter-spacing: 1.5px;
+  color: var(--cinza-secundario);
+  margin: 0 0 24px;
+}
+
+.ms-footer__form {
+  display: flex;
+  height: 38px;
+  background: var(--preto-profundo);
+  border: 1px solid var(--cinza-grafite);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.ms-footer__form:focus-within {
+  border-color: var(--roxo-neon);
+  box-shadow: 0 0 10px rgba(168, 85, 247, .35);
+}
+
+.ms-footer__form i.fa-envelope {
+  align-self: center;
+  margin-left: 12px;
+  color: var(--branco-suave);
+  font-size: 15px;
+}
+
+.ms-footer__input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  padding: 0 12px;
+  color: var(--branco-suave);
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: .5px;
+  min-width: 0;
+}
+
+.ms-footer__input::placeholder { color: var(--branco-suave); opacity: .85; }
+
+.ms-footer__btn {
+  width: 38px;
+  border: 0;
+  background: var(--roxo-principal);
+  color: var(--branco-suave);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .25s ease;
+}
+
+.ms-footer__btn:hover { background: var(--roxo-neon); }
+
+/* ---------- Rodapé inferior ---------- */
+.ms-footer__bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.ms-footer__copy {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--branco-suave);
+  margin: 0;
+}
+
+.ms-footer__copy span { color: var(--roxo-neon); }
+
+.ms-footer__divider {
+  width: 1px;
+  height: 36px;
+  background: var(--cinza-grafite);
+}
+
+.ms-footer__tagline {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--roxo-principal);
+  margin: 0;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 768px) {
+  .ms-footer__main { padding: 60px 20px 40px; flex-direction: column; }
+  .ms-footer__news { max-width: 100%; }
+  .ms-footer__logo-text { font-size: 28px; }
+  .ms-footer__bottom { flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; }
+  .ms-footer__divider { display: none; }
+}

@@ -1,0 +1,506 @@
+
+/* ========================================
+   PALETA DE CORES
+======================================== */
+
+:root {
+    --preto-profundo: #0B0B0F;
+    --grafite-escuro: #15151D;
+    --cinza-grafite: #242430;
+    --roxo-principal: #7C3AED;
+    --roxo-neon: #A855F7;
+    --lilas-claro: #EDE9FE;
+    --branco-suave: #F5F5F7;
+    --cinza-secundario: #A1A1AA;
+
+    --fonte: 'Inter', Arial, sans-serif;
+}
+
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--preto-profundo);
+    color: var(--branco-suave);
+    font-family: var(--fonte);
+    min-height: 100vh;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+*:focus-visible {
+    outline: 2px solid var(--roxo-neon);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   CONTAINER PRINCIPAL
+======================================== */
+
+.page {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    padding: 18px 24px 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.topo {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titulo h1 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--cinza-secundario);
+}
+
+.icone-coracao {
+    stroke: var(--roxo-neon);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   ORDENAÇÃO
+======================================== */
+
+.ordenar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.ordenar label {
+    font-size: 10px;
+    color: var(--cinza-secundario);
+}
+
+.ordenar select {
+    background: var(--cinza-grafite);
+    color: var(--branco-suave);
+
+    border: 1px solid #30303B;
+    border-radius: 5px;
+
+    padding: 7px 9px;
+
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+.conteudo {
+    display: grid;
+
+    grid-template-columns: 230px minmax(0, 1fr);
+
+    align-items: start;
+    gap: 24px;
+}
+
+
+/* ========================================
+   BANNER LATERAL
+======================================== */
+
+.banner {
+    width: 100%;
+    height: 480px;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(124, 58, 237, 0.25);
+}
+
+
+/* ========================================
+   ÁREA DOS PRODUTOS
+======================================== */
+
+.conteudo main {
+    width: 100%;
+    min-width: 0;
+}
+
+.produtos {
+    width: 100%;
+
+    list-style: none;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.produtos li {
+    min-width: 0;
+}
+
+
+/* ========================================
+   CARDS DOS PRODUTOS
+======================================== */
+
+.card {
+    width: 100%;
+    height: 205px;
+
+    padding: 15px 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 5px;
+
+    background: var(--grafite-escuro);
+
+    border: 1px solid var(--cinza-grafite);
+    border-radius: 9px;
+
+    color: var(--branco-suave);
+
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    border-color: var(--roxo-principal);
+
+    background: #1B1924;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.12);
+}
+
+
+/* ========================================
+   IMAGENS DOS PRODUTOS
+======================================== */
+
+.card-img {
+    width: 100%;
+    height: 125px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-img img {
+    max-width: 100%;
+    max-height: 100%;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* ========================================
+   INFORMAÇÕES DOS PRODUTOS
+======================================== */
+
+.card-info {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    gap: 4px;
+}
+
+.card-nome {
+    font-size: 11px;
+    font-weight: 600;
+
+    line-height: 1.3;
+
+    color: #FFFFFF;
+}
+
+.card-desc {
+    max-width: 150px;
+
+    font-size: 8px;
+
+    line-height: 1.4;
+
+    color: var(--cinza-secundario);
+}
+
+
+/* ========================================
+   AVISO INFERIOR
+======================================== */
+
+.aviso {
+    width: calc(100% - 50px);
+
+    min-height: 62px;
+
+    margin: 10px auto 0;
+
+    padding: 10px 16px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    border: 1px solid #20202A;
+
+    border-radius: 13px;
+
+    background: #0D0D12;
+}
+
+
+/* ÍCONE DO AVISO */
+
+.aviso-icone {
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #21182F;
+}
+
+
+/* TEXTO DO AVISO */
+
+.aviso-texto {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.aviso-texto strong {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.aviso-texto span {
+    font-size: 12px;
+
+    color: var(--cinza-secundario);
+
+    line-height: 1.4;
+}
+
+
+/* LINK DO AVISO */
+
+.aviso-link {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+    color: var(--roxo-neon);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: 0.2s;
+}
+
+.aviso-link:hover {
+    color: #FFFFFF;
+}
+
+.aviso-link svg {
+    stroke: currentColor;
+    fill: none;
+
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+======================================== */
+
+@media (max-width: 850px) {
+
+    .page {
+        padding: 20px 16px;
+    }
+
+    .conteudo {
+        grid-template-columns: 160px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .produtos {
+        gap: 12px;
+    }
+
+    .card {
+        height: 170px;
+    }
+
+    .card-img {
+        height: 105px;
+    }
+
+    .card-nome {
+        font-size: 9px;
+    }
+
+    .card-desc {
+        font-size: 7px;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+======================================== */
+
+@media (max-width: 550px) {
+
+    .page {
+        padding: 18px 12px;
+        gap: 20px;
+    }
+
+    .topo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .titulo h1 {
+        font-size: 21px;
+    }
+
+    .ordenar {
+        align-self: flex-end;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .banner {
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        object-fit: cover;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card {
+        height: 180px;
+        padding: 10px 7px;
+    }
+
+    .card-img {
+        height: 115px;
+    }
+
+    .card-nome {
+        font-size: 11px;
+    }
+
+    .card-desc {
+        font-size: 8px;
+    }
+
+    .aviso {
+        width: 100%;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .aviso-link {
+        margin-left: auto;
+    }
+}
